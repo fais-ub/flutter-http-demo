@@ -19,3 +19,5 @@ Demo mengirim `GET https://jsonplaceholder.typicode.com/albums/1`. Jika statusny
 ```
 
 `Album.fromJson` membaca ketiga field tersebut, dan demo menampilkan `title`.
+
+Jika API mengembalikan status selain `200 OK`, `fetchAlbum()` melempar exception `Gagal load album`, dan demo menampilkan pesan error.
